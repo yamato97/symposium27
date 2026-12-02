@@ -4,13 +4,13 @@ nav: true
 ---
 
 # Access information
-## Venue: Neorex Place seminar room, Science South Bldg.
+### Venue: Neorex Place seminar room, Science South Bldg.
 
 {% include figure.html img="ScienceSouthBldg.png" alt="intro image here" caption="from subway sta. to venue" width="75%" %}
 
-## To Nagoya University
+### Transportation
 
-[Transportation](https://www.phys.nagoya-u.ac.jp/en/about/access.html)
+[To Nagoya University, Higashiyama campus](https://www.phys.nagoya-u.ac.jp/en/about/access.html)
 
 
 <!--
