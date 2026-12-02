@@ -3,7 +3,9 @@ title: Access
 nav: true
 ---
 
-# Under construction
+# From subway sta. (Meijo Line, NagoyaDaigaku) to the venue (Neorex Place seminar room, Science South Bldg.)
+
+{% include figure.html img="RigakuSouthBldg.png" alt="intro image here" caption="from subway sta. to the venue" width="25%" %}
 
 <!--
 # Introduction
