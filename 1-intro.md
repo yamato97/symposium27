@@ -3,9 +3,15 @@ title: Access
 nav: true
 ---
 
-# From subway sta. (Meijo Line, NagoyaDaigaku) to the venue (Neorex Place seminar room, Science South Bldg.)
+# Access information
+## Venue: Neorex Place seminar room, Science South Bldg.
 
-{% include figure.html img="ScienceSouthBldg.png" alt="intro image here" caption="from subway sta. to the venue" width="25%" %}
+{% include figure.html img="ScienceSouthBldg.png" alt="intro image here" caption="from subway sta. to venue" width="75%" %}
+
+## To Nagoya University
+
+[Transportation](https://www.phys.nagoya-u.ac.jp/en/about/access.html)
+
 
 <!--
 # Introduction
