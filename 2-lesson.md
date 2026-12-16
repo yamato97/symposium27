@@ -8,8 +8,6 @@ nav: true
 
 ## Program
 
-### Under construction
-
 <!--
 <table>
 <thead>
@@ -34,17 +32,17 @@ nav: true
 | Time<br> |  | Speaker / Title | 
 | :--- | :--- | :--- |
 | 10:25-10:30 | Opening remark | |
-| 10:30-11:00 | | **Norio YOSHIDA**<br>Advancing solvation theory for biomolecule with RISMiCal<br><br> |
-| 11:00-11:30 | | **David LEITNER**<br>Protein-water energy dynamics and thermal transport during chemical reactions in the cell<br><br> | 
+| 10:30-11:00 | | **Norio YOSHIDA**<br><i>Advancing solvation theory for biomolecule with RISMiCal</i><br><br> |
+| 11:00-11:30 | | **David LEITNER**<br><i>Protein-water energy dynamics and thermal transport during chemical reactions in the cell</i><br><br> | 
 | 11:30-13:00 | Lunch break / Business meeting | |
-| 13:00-13:30 | | **Toshifumi MORI**<br>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function<br><br> |
-| 13:30-14:00 | | **Hidekazu HIROAKI**<br>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins<br><br> |
+| 13:00-13:30 | | **Toshifumi MORI**<br><i>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</i><br><br> |
+| 13:30-14:00 | | **Hidekazu HIROAKI**<br><i>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</i><br><br> |
 | 14:00-14:15 | Coffee break | |
-| 14:15-14:45 | | **Kazutomo KAWAGUCHI**<br>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations<br><br> |
-| 14:45-15:15 | | **Chihiro SATO**<br>Glycan and protein interaction, perspective from biochemical approach<br><br> |
+| 14:15-14:45 | | **Kazutomo KAWAGUCHI**<br><i>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</i><br><br> |
+| 14:45-15:15 | | **Chihiro SATO**<br><i>Glycan and protein interaction, perspective from biochemical approach</i><br><br> |
 | 15:15-15:30 | Coffee break | |
-| 15:30-15:45 | | **Kosei NOZAKI**<br>A single direction in AlphaFold2's internal representation contols predicted protein structures<br><br> |
-| 15:45-16:00 | | **Futa YOSHIMURA**<br>VET-MA approach to understand thermal boundary conductance at the protein/water interface<br><br> |
+| 15:30-15:45 | | **Kosei NOZAKI**<br><i>A single direction in AlphaFold2's internal representation contols predicted protein structures</i><br><br> |
+| 15:45-16:00 | | **Futa YOSHIMURA**<br><i>VET-MA approach to understand thermal boundary conductance at the protein/water interface</i><br><br> |
 | 16:00-16:05 | Closing remark | |
 
 
