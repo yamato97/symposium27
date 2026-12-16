@@ -29,20 +29,20 @@ nav: true
 </table>
 -->
 
-| Time<br> |  | Speaker / Title | 
+| Time<br> |  | Speaker / <i>Title<i> | 
 | :---------------- | :---- | :--- |
 | 10:25~10:30 | ( Opening remark )<br> | |
-| 10:30~11:00<br><br> | | **Norio YOSHIDA**<br><i>Advancing solvation theory for biomolecule with RISMiCal</i><br><br> |
-| 11:00~11:30<br><br> | | **David LEITNER**<br><i>Protein-water energy dynamics and thermal transport during chemical reactions in the cell</i><br><br> | 
+| 10:30~11:00<br><br> | | <b>Norio YOSHIDA</b><br><i><b>Advancing solvation theory for biomolecule with RISMiCal</b></i><br><br> |
+| 11:00~11:30<br><br> | | <b>David LEITNER</b><br><i><b>Protein-water energy dynamics and thermal transport during chemical reactions in the cell</b></i><br><br> | 
 | 11:30~13:00 | ( Lunch break / Business meeting )<br> | |
-| 13:00~13:30<br><br> | | **Toshifumi MORI**<br><i>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</i><br><br> |
-| 13:30~14:00<br><br> | | **Hidekazu HIROAKI**<br><i>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</i><br><br> |
+| 13:00~13:30<br><br> | | <b>Toshifumi MORI</b><br>><i><b>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</b></i><br><br> |
+| 13:30~14:00<br><br> | | <b>Hidekazu HIROAKI</b><br><i><b>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</b></i><br><br> |
 | 14:00~14:15 | ( Coffee break )<br> | |
-| 14:15~14:45<br><br> | | **Kazutomo KAWAGUCHI**<br><i>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</i><br><br> |
-| 14:45~15:15<br><br> | | **Chihiro SATO**<br><i>Glycan and protein interaction, perspective from biochemical approach</i><br><br> |
+| 14:15~14:45<br><br> | | <b>Kazutomo KAWAGUCHI</b><br><i><b>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</b></i><br><br> |
+| 14:45~15:15<br><br> | | <b>Chihiro SATO</b><br><i><b>Glycan and protein interaction, perspective from biochemical approach</b></i><br><br> |
 | 15:15~15:30 | ( Coffee break )<br> | |
-| 15:30~15:45<br><br> | | **Kosei NOZAKI**<br><i>A single direction in AlphaFold2's internal representation contols predicted protein structures</i><br><br> |
-| 15:45~16:00<br><br> | | **Futa YOSHIMURA**<br><i>VET-MA approach to understand thermal boundary conductance at the protein/water interface</i><br><br> |
+| 15:30~15:45<br><br> | | <b>Kosei NOZAKI</b><br><i><b>A single direction in AlphaFold2's internal representation contols predicted protein structures</b></i><br><br> |
+| 15:45~16:00<br><br> | | <b>Futa YOSHIMURA</b><br><i><b>VET-MA approach to understand thermal boundary conductance at the protein/water interface</b></i><br><br> |
 | 16:00~16:05 | ( Closing remark ) | |
 
 
