@@ -30,7 +30,7 @@ nav: true
 -->
 
 | Time<br> |  | Speaker / Title | 
-| :----------- | :--- | :--- |
+| :----------- | :------------ | :--- |
 | 10:25~10:30 | Opening remark<br> | |
 | 10:30~11:00<br><br> | | **Norio YOSHIDA**<br><i>Advancing solvation theory for biomolecule with RISMiCal</i><br><br> |
 | 11:00~11:30<br><br> | | **David LEITNER**<br><i>Protein-water energy dynamics and thermal transport during chemical reactions in the cell</i><br><br> | 
