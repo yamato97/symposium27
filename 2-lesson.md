@@ -38,11 +38,11 @@ nav: true
 | <b>13:00~13:30</b><br><br> | | <b><span style="color:#000080;">Toshifumi MORI</span></b><br><i><b>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</b></i><br><br> |
 | <b>13:30~14:00</b><br><br> | | <b><span style="color:#000080;">Hidekazu HIROAKI</span></b><br><i><b>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</b></i><br><br> |
 | <b>14:00~14:15</b> | ( Coffee break )<br> | |
-| <b>14:15~14:45</b><br><br> | | <b><span style=color:#000080;">Kazutomo KAWAGUCHI</span></b><br><i><b>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</b></i><br><br> |
-| <b>14:45~15:15</b><br><br> | | <b><span style=color:#000080;">Chihiro SATO</span></b><br><i><b>Glycan and protein interaction, perspective from biochemical approach</b></i><br><br> |
+| <b>14:15~14:45</b><br><br> | | <b><span style="color:#000080;">Kazutomo KAWAGUCHI</span></b><br><i><b>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</b></i><br><br> |
+| <b>14:45~15:15</b><br><br> | | <b><span style="color:#000080;">Chihiro SATO</span></b><br><i><b>Glycan and protein interaction, perspective from biochemical approach</b></i><br><br> |
 | <b>15:15~15:30</b> | ( Coffee break )<br> | |
-| <b>15:30~15:45</b><br><br> | | <b><span style=color:#000080;">Kosei NOZAKI</span></b><br><i><b>A single direction in AlphaFold2's internal representation contols predicted protein structures</b></i><br><br> |
-| <b>15:45~16:00</b><br><br> | | <b><span style=color:#000080;">Futa YOSHIMURA</span></b><br><i><b>VET-MA approach to understand thermal boundary conductance at the protein/water interface</b></i><br><br> |
+| <b>15:30~15:45</b><br><br> | | <b><span style="color:#000080;">Kosei NOZAKI</span></b><br><i><b>A single direction in AlphaFold2's internal representation contols predicted protein structures</b></i><br><br> |
+| <b>15:45~16:00</b><br><br> | | <b><span style="color:#000080;">Futa YOSHIMURA</span></b><br><i><b>VET-MA approach to understand thermal boundary conductance at the protein/water interface</b></i><br><br> |
 | <b>16:00~16:05</b> | ( Closing remark ) | |
 
 
