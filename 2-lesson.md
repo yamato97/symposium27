@@ -10,6 +10,7 @@ nav: true
 
 ### Under construction
 
+<!--
 <table>
 <thead>
 <tr>
@@ -28,6 +29,7 @@ nav: true
 </tr>
 </tbody>
 </table>
+-->
 
 <!-- | Time | Speaker<br>Title | 
 | :--- | :--- |
