@@ -10,6 +10,25 @@ nav: true
 
 ### Under construction
 
+<table>
+<thead>
+<tr>
+<th><i>斜体にできます</i></th>
+<th>2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>太字にできます</b></td>
+<td>b</td>
+</tr>
+<tr>
+<td><span style="color:#c6018b;">文字色を変更できます</span></td>
+<td>b</td>
+</tr>
+</tbody>
+</table>
+
 <!-- | Time | Speaker<br>Title | 
 | :--- | :--- |
 | 10:25 - 10:30 | (Opening remark) |
