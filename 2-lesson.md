@@ -35,7 +35,7 @@ nav: true
 | 10:30~11:00<br><br> | | <b>Norio YOSHIDA</b><br><i><b>Advancing solvation theory for biomolecule with RISMiCal</b></i><br><br> |
 | 11:00~11:30<br><br> | | <b>David LEITNER</b><br><i><b>Protein-water energy dynamics and thermal transport during chemical reactions in the cell</b></i><br><br> | 
 | 11:30~13:00 | ( Lunch break / Business meeting )<br> | |
-| 13:00~13:30<br><br> | | <b>Toshifumi MORI</b><br>><i><b>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</b></i><br><br> |
+| 13:00~13:30<br><br> | | <b>Toshifumi MORI</b><br><i><b>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</b></i><br><br> |
 | 13:30~14:00<br><br> | | <b>Hidekazu HIROAKI</b><br><i><b>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</b></i><br><br> |
 | 14:00~14:15 | ( Coffee break )<br> | |
 | 14:15~14:45<br><br> | | <b>Kazutomo KAWAGUCHI</b><br><i><b>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</b></i><br><br> |
