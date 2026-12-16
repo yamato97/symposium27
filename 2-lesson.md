@@ -31,21 +31,21 @@ nav: true
 </table>
 -->
 
-| Time<br> | Speaker<br>Title | 
-| :--- | :--- |
-| 10:25<br> | (Opening remark) |
-| 10:30<br> | **Norio YOSHIDA**<br>Advancing solvation theory for biomolecule with RISMiCal |
-| 11:00<br> | **David LEITNER**<br>Protein-water energy dynamics and thermal transport during chemical reactions in the cell | 
-| 11:30<br> | (Lunch break / Business meeting) | 
-| 13:00<br> | **Toshifumi MORI**<br>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function |
-| 13:30<br> | **Hidekazu HIROAKI**<br>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins |
-| 14:00<br> | (Coffee break) |
-| 14:15<br> | **Kazutomo KAWAGUCHI**<br>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations |
-| 14:45<br> | **Chihiro SATO**<br>Glycan and protein interaction, perspective from biochemical approach |
-| 15:15<br> | (Coffee break) |
-| 15:30<br> | **Kosei NOZAKI**<br>A single direction in AlphaFold2's internal representation contols predicted protein structures |
-| 15:45<br> | **Futa YOSHIMURA**<br>VET-MA approach to understand thermal boundary conductance at the protein/water interface |
-| 16:00<br> | (Closing remark) |
+| Time<br> |  | Speaker / Title | 
+| :--- | :--- | :--- |
+| 10:25<br> | (Opening remark) | |
+| 10:30<br> | | **Norio YOSHIDA**<br>Advancing solvation theory for biomolecule with RISMiCal |
+| 11:00<br> | | **David LEITNER**<br>Protein-water energy dynamics and thermal transport during chemical reactions in the cell | 
+| 11:30<br> | (Lunch break / Business meeting) | |
+| 13:00<br> | | **Toshifumi MORI**<br>Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function |
+| 13:30<br> | | **Hidekazu HIROAKI**<br>From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins |
+| 14:00<br> | (Coffee break) | |
+| 14:15<br> | | **Kazutomo KAWAGUCHI**<br>Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations |
+| 14:45<br> | | **Chihiro SATO**<br>Glycan and protein interaction, perspective from biochemical approach |
+| 15:15<br> | (Coffee break) | |
+| 15:30<br> | | **Kosei NOZAKI**<br>A single direction in AlphaFold2's internal representation contols predicted protein structures |
+| 15:45<br> | | **Futa YOSHIMURA**<br>VET-MA approach to understand thermal boundary conductance at the protein/water interface |
+| 16:00<br> | (Closing remark) | |
 
 
 <!--
