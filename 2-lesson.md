@@ -31,19 +31,19 @@ nav: true
 
 | Time<br> |  | Speaker / <i>Title</i> | Abstract |
 | :---------------- | :---- | :--- | :--------- |
-| <b>10:25~10:30</b> | ( Opening remark )<br> | | |
+| <b>10:25~10:30</b> | (Opening remark)<br> | | |
 | <b>10:30~11:00</b><br><br> | | <b><span style="color:#000080;">Norio YOSHIDA</span></b><br><i><b><span style="color:#800080;">Advancing solvation theory for biomolecule with RISMiCal</span></b></i><br><br> |  <a href="https://www.dropbox.com/scl/fi/fgh3pg9hdggjgl8unl9k4/YOSHIDA_Norio.pdf?rlkey=atjl8u1g16fp2dfcxjezpyqz7&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a> |
 | <b>11:00~11:30</b><br><br> | | <b><span style="color:#000080;">David LEITNER</span></b><br><i><b><span style="color:#800080;">Protein-water energy dynamics and thermal transport during chemical reactions in the cell</span></b></i><br><br> | <a href="https://www.dropbox.com/scl/fi/77k55mbjufxlm9zbadkpf/LEITNER_David.pdf?rlkey=kpowcwnfpb7s7ao54rs87nksk&e=3&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a> |
-| <b>11:30~13:00</b> | ( Lunch break / Business meeting )<br> | |
+| <b>11:30~13:00</b> | (Lunch break / Business meeting)<br> | |
 | <b>13:00~13:30</b><br><br> | | <b><span style="color:#000080;">Toshifumi MORI</span></b><br><i><b><span style="color:#800080;">Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</span></b></i><br><br> | |
 | <b>13:30~14:00</b><br><br> | | <b><span style="color:#000080;">Hidekazu HIROAKI</span></b><br><i><b><span style="color:#800080;">From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</span></b></i><br><br> | <a href="https://www.dropbox.com/scl/fi/eu2650xboz54zqo8fo1xt/HIROAKI_Hidekazu.pdf?rlkey=70ukv4zalf6no2lyqvcya85r8&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a> |
-| <b>14:00~14:15</b> | ( Coffee break )<br> | |
+| <b>14:00~14:15</b> | (Coffee break)<br> | |
 | <b>14:15~14:45</b><br><br> | | <b><span style="color:#000080;">Kazutomo KAWAGUCHI</span></b><br><i><b><span style="color:#800080;">Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</span></b></i><br><br> | <a href="https://www.dropbox.com/scl/fi/w1o7yjarasmkl1xkp17mx/KAWAGUCHI_Kazutomo.pdf?rlkey=6gwqwoiym8vk8uyex29mgf8ag&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a> |
 | <b>14:45~15:15</b><br><br> | | <b><span style="color:#000080;">Chihiro SATO</span></b><br><i><b><span style="color:#800080;">Glycan and protein interaction, perspective from biochemical approach</span></b></i><br><br> |  <a href="https://www.dropbox.com/scl/fi/csuwuoyjjqil1x79xiyce/SATO_Chihiro.pdf?rlkey=eissvxkbejbki4hbk0tzasaze&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a>|
-| <b>15:15~15:30</b> | ( Coffee break )<br> | | |
+| <b>15:15~15:30</b> | (Coffee break)<br> | | |
 | <b>15:30~15:45</b><br><br> | | <b><span style="color:#000080;">Kosei NOZAKI</span></b><br><i><b><span style="color:#800080;">A single direction in AlphaFold2's internal representation controls predicted protein structures</span></b></i><br><br> | <a href="https://www.dropbox.com/scl/fi/y8uaiiq0wnkscj47bdvwj/NOZAKI_Kosei.pdf?rlkey=shfpzrwxckgcp3m7twsxnivy7&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a> |
 | <b>15:45~16:00</b><br><br> | | <b><span style="color:#000080;">Futa YOSHIMURA</span></b><br><i><b><span style="color:#800080;">VET-MA approach to understand thermal boundary conductance at the protein/water interface</span></b></i><br><br> | <a href="https://www.dropbox.com/scl/fi/ivky18fjhnkxa8vck6dum/YOSHIMURA_Futa.pdf?rlkey=a131b98xf1sbs2fcga7i6yutu&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="25"></a> |
-| <b>16:00~16:05</b> | ( Closing remark ) | | |
+| <b>16:00~16:05</b> | (Closing remark) | | |
 
 
 <!--
