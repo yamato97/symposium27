@@ -3,9 +3,11 @@ title: Lunch
 nav: true
 ---
 
-# [Lunch order form](https://forms.gle/XhLSendhD2CAdHNR6)
+## [Lunch order form](https://forms.gle/XhLSendhD2CAdHNR6)
 
-# Restaurant/Cafe/First Food/Convenience store
+Invited speakers will be provided with a complimentary lunch.
+
+## Restaurant/Cafe/First Food/Convenience store
 {% include figure.html img="restaurant.png" alt="intro image here" caption="Food map" width="80%" %}
 
 <!--
