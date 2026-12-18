@@ -5,7 +5,8 @@ nav: true
 
 ## [Lunch order form](https://forms.gle/XhLSendhD2CAdHNR6)
 
-Invited speakers will be provided with a complimentary lunch.
+- Please place your order by Friday, 15th of January, 2027.
+- Invited speakers will be provided with a complimentary lunch.
 
 ## Restaurant/Cafe/First Food/Convenience store
 {% include figure.html img="restaurant.png" alt="intro image here" caption="Food map" width="80%" %}
