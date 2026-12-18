@@ -37,7 +37,7 @@ nav: true
 | <b>11:30~13:00</b> | ( Lunch break / Business meeting )<br> | |
 | <b>13:00~13:30</b><br><br> | | <b><span style="color:#000080;">Toshifumi MORI</span></b><br><i><b><span style="color:#800080;">Interplay of conformational transitions and chemical reactions in biomolecules during catalysis and function</span></b></i><br><br> | |
 | <b>13:30~14:00</b><br><br> | | <b><span style="color:#000080;">Hidekazu HIROAKI</span></b><br><i><b><span style="color:#800080;">From chemical shifts to molecular interactions: NMR-based analysis of intrinsically disordered proteins</span></b></i><br><br> | |
-| <b>14:00~14:15</b> | ( Coffee break )<br> | |
+| <b>14:00~14:15</b> | ( Coffee break )<br> | <a href="https://www.dropbox.com/scl/fi/eu2650xboz54zqo8fo1xt/HIROAKI_Hidekazu.pdf?rlkey=70ukv4zalf6no2lyqvcya85r8&dl=0" target="_blank" rel="noopener noreferrer"><img src="{{ './images/download.png' | relative_url }}" alt="[download]" width="40"></a> |
 | <b>14:15~14:45</b><br><br> | | <b><span style="color:#000080;">Kazutomo KAWAGUCHI</span></b><br><i><b><span style="color:#800080;">Efficient calculation of binding free energy shifts in protein complexes induced by amino acid mutations using molecular dynamics simulations</span></b></i><br><br> | |
 | <b>14:45~15:15</b><br><br> | | <b><span style="color:#000080;">Chihiro SATO</span></b><br><i><b><span style="color:#800080;">Glycan and protein interaction, perspective from biochemical approach</span></b></i><br><br> | |
 | <b>15:15~15:30</b> | ( Coffee break )<br> | | |
