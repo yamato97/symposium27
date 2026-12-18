@@ -1,9 +1,12 @@
 ---
-title: Menu-4
-nav: false
+title: Lunch
+nav: true
 ---
 
-# Under construction
+# [Lunch order form](https://forms.gle/XhLSendhD2CAdHNR6)
+
+# Restaurant/Cafe/First Food/Convenience store
+{% include figure.html img="restaurant.png" alt="intro image here" caption="sponser" width="25%" %}
 
 <!--
 # Create Lesson Content
