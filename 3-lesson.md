@@ -6,7 +6,7 @@ nav: true
 # [Lunch order form](https://forms.gle/XhLSendhD2CAdHNR6)
 
 # Restaurant/Cafe/First Food/Convenience store
-{% include figure.html img="restaurant.png" alt="intro image here" caption="sponser" width="25%" %}
+{% include figure.html img="restaurant.png" alt="intro image here" caption="Food map" width="80%" %}
 
 <!--
 # Create Lesson Content
