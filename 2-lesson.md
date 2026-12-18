@@ -30,7 +30,7 @@ nav: true
 -->
 
 | Time<br> |  | Speaker / <i>Title</i> | Abstract |
-| :---------------- | :---- | :--- | :--- |
+| :---------------- | :---- | :--- | :--------- |
 | <b>10:25~10:30</b> | ( Opening remark )<br> | | |
 | <b>10:30~11:00</b><br><br> | | <b><span style="color:#000080;">Norio YOSHIDA</span></b><br><i><b><span style="color:#800080;">Advancing solvation theory for biomolecule with RISMiCal</span></b></i><br><br> | |
 | <b>11:00~11:30</b><br><br> | | <b><span style="color:#000080;">David LEITNER</span></b><br><i><b><span style="color:#800080;">Protein-water energy dynamics and thermal transport during chemical reactions in the cell</span></b></i><br><br> | <a href="https://www.dropbox.com/scl/fi/77k55mbjufxlm9zbadkpf/LEITNER_David.pdf?rlkey=kpowcwnfpb7s7ao54rs87nksk&e=3&dl=0"><img src="{{ '/assets/images/download.png' | relative_url }}" width="160"></a> |
